@@ -78,7 +78,7 @@ a {
 .site-header {
   display: flex;
   flex-wrap: wrap;
-  align-items: baseline;
+  align-items: center;
   justify-content: space-between;
   gap: 0.75rem 1.5rem;
   padding: 1.25rem 0 1rem;
@@ -90,6 +90,32 @@ a {
   flex-direction: column;
   text-decoration: none;
   line-height: 1.05;
+}
+
+.wordmark-with-logo {
+  flex-direction: row;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.wordmark-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.brand-logo {
+  display: block;
+  width: 5.1rem;
+  height: 3.87rem;
+  overflow: hidden;
+  flex: none;
+}
+
+.brand-logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  mix-blend-mode: multiply;
 }
 
 .wordmark-name {
@@ -246,6 +272,69 @@ h1 em {
   text-underline-offset: 0.18em;
 }
 
+.about-mark {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.85rem;
+}
+
+.portrait {
+  width: 8.5rem;
+  height: 8.5rem;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 16%;
+}
+
+.practice {
+  margin-top: 0;
+}
+
+.gallery.practice img {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center;
+}
+
+.scans {
+  margin-top: 1.15rem;
+}
+
+.gallery figure.is-gif {
+  justify-self: center;
+  width: min(100%, 28rem);
+}
+
+.gallery figure.is-gif img {
+  width: 100%;
+  background: #111;
+}
+
+.sdgs {
+  display: grid;
+  grid-template-columns: repeat(5, 5.7rem);
+  gap: 0.55rem;
+  margin: 0.9rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sdgs a {
+  line-height: 0;
+}
+
+.sdgs img {
+  display: block;
+  width: 5.7rem;
+  height: 5.7rem;
+}
+
+.sdgs a:hover img {
+  outline: 2px solid var(--copper);
+  outline-offset: 2px;
+}
+
 .page-intro {
   padding: clamp(2.5rem, 7vw, 4.75rem) 0 0.5rem;
 }
@@ -390,6 +479,10 @@ model-viewer {
     max-width: 46rem;
   }
 
+  .gallery.scans figure.is-gif {
+    grid-column: 1 / -1;
+  }
+
   .site-footer {
     grid-template-columns: 1.4fr 1fr 1.2fr;
     align-items: start;
@@ -404,6 +497,26 @@ model-viewer {
 
   .site-header {
     align-items: center;
+  }
+
+  .brand-logo {
+    width: 4.275rem;
+    height: 3.24rem;
+  }
+
+  .portrait {
+    width: 7rem;
+    height: 7rem;
+  }
+
+  .sdgs {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    width: 100%;
+  }
+
+  .sdgs img {
+    width: 100%;
+    height: auto;
   }
 
   .site-nav {

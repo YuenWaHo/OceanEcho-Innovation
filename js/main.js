@@ -49,6 +49,7 @@
       if (!file) return;
 
       var figure = document.createElement("figure");
+      if (/\.gif$/i.test(file)) figure.classList.add("is-gif");
       var image = document.createElement("img");
       var captionText = item.caption || file;
       image.alt = captionText;
